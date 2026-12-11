@@ -3,7 +3,7 @@
   "yearLabel": "2026–27",
   "source": "https://www.bpd3.org/o/bpd3/page/regular-board-meeting",
   "schedulePage": "https://www.bpd3.org/page/board-of-education-school-board-meetings",
-  "updated": "2026-11-13",
+  "updated": "2026-12-11",
   "defaults": {
     "time": "6:30 PM",
     "location": "Beach Park Middle School (Cafeteria)",
@@ -157,7 +157,7 @@
       "type": "Regular",
       "special": null,
       "agenda": "https://drive.google.com/file/d/1uKFzwoOO4rh9rtVt6VKCtHRwa3Y0-ZxN/view",
-      "minutes": null,
+      "minutes": "https://drive.google.com/file/d/1VGFQCAICzrBzCCVOLb291aFOVl9hk_xv/view",
       "cats": [
         "curriculum",
         "policy",
@@ -214,7 +214,6 @@
           "Translator requests: contact the District Parent and Community Relations Coordinator at 847-599-5029 at least three days ahead"
         ]
       },
-      "minutesNote": "Will be posted after they are approved at the November board meeting",
       "sourceNote": "Summarized from the October 19, 2026 agenda published by the district. Minutes are expected after approval at the November 16 meeting.",
       "basis": "agenda"
     },
@@ -241,13 +240,14 @@
       "mon": "Dec",
       "type": "Regular",
       "special": "Levy Hearing",
-      "agenda": null,
+      "agenda": "https://drive.google.com/file/d/1cU0eXEirct2NUVV8WoTRii_-zyfsGHNi/view",
       "minutes": null,
       "cats": [
         "finance"
       ],
       "items": [],
-      "detail": {}
+      "detail": {},
+      "minutesNote": "Will be posted after they are approved at the January board meeting"
     },
     {
       "date": "2027-01-11",
